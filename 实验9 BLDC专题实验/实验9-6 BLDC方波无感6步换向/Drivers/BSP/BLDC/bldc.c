@@ -1,0 +1,201 @@
+/**
+ ****************************************************************************************************
+ * @file        bldc.c
+ * @author      正点原子团队(ALIENTEK)
+ * @version     V1.0
+ * @date        2021-10-14
+ * @brief       BLDC 驱动代码
+ * @license     Copyright (c) 2020-2032, 广州市星翼电子科技有限公司
+ ****************************************************************************************************
+ * @attention
+ *
+ * 实验平台:正点原子 F407电机开发板
+ * 在线视频:www.yuanzige.com
+ * 技术论坛:www.openedv.com
+ * 公司网址:www.alientek.com
+ * 购买地址:openedv.taobao.com
+ *
+ * 修改说明
+ * V1.0 20211014
+ * 第一次发布
+ *
+ ****************************************************************************************************
+ */
+
+#include "./BSP/BLDC/bldc.h"
+#include "./BSP/TIMER/bldc_tim.h"
+
+_bldc_obj g_bldc_motor1 = {STOP,0,0,CCW,0,0,0,0,0,0};   /*电机结构体*/
+/**
+ * @brief       无刷电机初始化，包括定时器，编码器以及SD引脚初始化
+ * @param       arr: 自动重装值
+ * @param       psc: 时钟预分频数
+ * @retval      无
+ */
+void bldc_init(uint16_t arr, uint16_t psc)
+{
+    GPIO_InitTypeDef gpio_init_struct;
+
+    SHUTDOWN_PIN_GPIO_CLK_ENABLE();
+    SHUTDOWN2_PIN_GPIO_CLK_ENABLE();
+
+    gpio_init_struct.Pin = SHUTDOWN_PIN;
+    gpio_init_struct.Mode = GPIO_MODE_OUTPUT_PP;
+    gpio_init_struct.Pull = GPIO_NOPULL;
+    gpio_init_struct.Speed = GPIO_SPEED_FREQ_LOW;
+    HAL_GPIO_Init(SHUTDOWN_PIN_GPIO, &gpio_init_struct);
+
+    gpio_init_struct.Pin = SHUTDOWN2_PIN;
+    HAL_GPIO_Init(SHUTDOWN2_PIN_GPIO, &gpio_init_struct);
+    atim_timx_oc_chy_init(arr,  psc);
+    SHUTDOWN_EN;
+}
+
+/**
+ * @brief       BLDC控制函数
+ * @param       dir :电机方向, Duty:PWM占空比
+ * @retval      无
+ */
+void bldc_ctrl(uint8_t motor_id,int32_t dir,float duty)
+{
+    if(motor_id == MOTOR_1)
+    {
+        g_bldc_motor1.dir = dir;            /* 方向 */
+        g_bldc_motor1.pwm_duty = duty;      /* 占空比 */
+    }
+}
+/************************************* BLDC相关函数 *************************************/
+/**
+  * @brief  关闭电机运转
+  * @param  无
+  * @retval 无
+  */
+void stop_motor1(void)
+{
+    /* 关闭半桥芯片输出 */
+    SHUTDOWN_OFF;
+    /* 关闭PWM输出 */
+    HAL_TIM_PWM_Stop(&g_atimx_handle,TIM_CHANNEL_1);
+    HAL_TIM_PWM_Stop(&g_atimx_handle,TIM_CHANNEL_2);
+    HAL_TIM_PWM_Stop(&g_atimx_handle,TIM_CHANNEL_3);
+    /* 上下桥臂全部关断 */
+    g_atimx_handle.Instance->CCR2 = 0;
+    g_atimx_handle.Instance->CCR1 = 0;
+    g_atimx_handle.Instance->CCR3 = 0;
+    HAL_GPIO_WritePin(M1_LOW_SIDE_U_PORT,M1_LOW_SIDE_U_PIN,GPIO_PIN_RESET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_V_PORT,M1_LOW_SIDE_V_PIN,GPIO_PIN_RESET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_W_PORT,M1_LOW_SIDE_W_PIN,GPIO_PIN_RESET);
+}
+
+/**
+  * @brief  开启电机运转
+  * @param  无
+  * @retval 无
+  */
+void start_motor1(void)
+{
+    SHUTDOWN_EN;
+    /* 使能PWM输出 */
+    HAL_TIM_PWM_Start(&g_atimx_handle,TIM_CHANNEL_1);
+    HAL_TIM_PWM_Start(&g_atimx_handle,TIM_CHANNEL_2);
+    HAL_TIM_PWM_Start(&g_atimx_handle,TIM_CHANNEL_3);
+}
+
+/*************************** 上下桥臂的导通情况，共6种，也称为6步换向（接口一） ****************************/
+
+
+/**
+  * @brief  U相上桥臂导通，V相下桥臂导通
+  * @param  无
+  * @retval 无
+  */
+void m1_uhvl(void)
+{
+    g_atimx_handle.Instance->CCR1 = g_bldc_motor1.pwm_duty;                 /* U相上桥臂PWM */
+    g_atimx_handle.Instance->CCR2 = 0;
+    g_atimx_handle.Instance->CCR3 = 0;
+    HAL_GPIO_WritePin(M1_LOW_SIDE_V_PORT,M1_LOW_SIDE_V_PIN,GPIO_PIN_SET);   /* V相下桥臂导通 */
+    HAL_GPIO_WritePin(M1_LOW_SIDE_U_PORT,M1_LOW_SIDE_U_PIN,GPIO_PIN_RESET); /* U相下桥臂关闭 */
+    HAL_GPIO_WritePin(M1_LOW_SIDE_W_PORT,M1_LOW_SIDE_W_PIN,GPIO_PIN_RESET); /* W相下桥臂关闭 */
+}
+
+/**
+  * @brief  U相上桥臂导通，W相下桥臂导通
+  * @param  无
+  * @retval 无
+  */
+void m1_uhwl(void)
+{
+    g_atimx_handle.Instance->CCR1 = g_bldc_motor1.pwm_duty;
+    g_atimx_handle.Instance->CCR2 = 0;
+    g_atimx_handle.Instance->CCR3 = 0;
+    HAL_GPIO_WritePin(M1_LOW_SIDE_W_PORT,M1_LOW_SIDE_W_PIN,GPIO_PIN_SET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_U_PORT,M1_LOW_SIDE_U_PIN,GPIO_PIN_RESET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_V_PORT,M1_LOW_SIDE_V_PIN,GPIO_PIN_RESET);
+}
+
+/**
+  * @brief  V相上桥臂导通，W相下桥臂导通
+  * @param  无
+  * @retval 无
+  */
+void m1_vhwl(void)
+{
+    g_atimx_handle.Instance->CCR1=0;
+    g_atimx_handle.Instance->CCR2 = g_bldc_motor1.pwm_duty;
+    g_atimx_handle.Instance->CCR3=0;
+    HAL_GPIO_WritePin(M1_LOW_SIDE_W_PORT,M1_LOW_SIDE_W_PIN,GPIO_PIN_SET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_U_PORT,M1_LOW_SIDE_U_PIN,GPIO_PIN_RESET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_V_PORT,M1_LOW_SIDE_V_PIN,GPIO_PIN_RESET);
+}
+
+/**
+  * @brief  V相上桥臂导通，U相下桥臂导通
+  * @param  无
+  * @retval 无
+  */
+void m1_vhul(void)
+{
+    g_atimx_handle.Instance->CCR1 = 0;
+    g_atimx_handle.Instance->CCR2 = g_bldc_motor1.pwm_duty;
+    g_atimx_handle.Instance->CCR3 = 0;
+    HAL_GPIO_WritePin(M1_LOW_SIDE_U_PORT,M1_LOW_SIDE_U_PIN,GPIO_PIN_SET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_V_PORT,M1_LOW_SIDE_V_PIN,GPIO_PIN_RESET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_W_PORT,M1_LOW_SIDE_W_PIN,GPIO_PIN_RESET);
+}
+
+/**
+  * @brief  W相上桥臂导通，U相下桥臂导通
+  * @param  无
+  * @retval 无
+  */
+void m1_whul(void)
+{
+    g_atimx_handle.Instance->CCR1 = 0;
+    g_atimx_handle.Instance->CCR2 = 0;
+    g_atimx_handle.Instance->CCR3 = g_bldc_motor1.pwm_duty;
+
+    HAL_GPIO_WritePin(M1_LOW_SIDE_U_PORT,M1_LOW_SIDE_U_PIN,GPIO_PIN_SET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_V_PORT,M1_LOW_SIDE_V_PIN,GPIO_PIN_RESET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_W_PORT,M1_LOW_SIDE_W_PIN,GPIO_PIN_RESET);
+}
+
+/**
+  * @brief  W相上桥臂导通，V相下桥臂导通
+  * @param  无
+  * @retval 无
+  */
+void m1_whvl(void)
+{
+    g_atimx_handle.Instance->CCR1 = 0;
+    g_atimx_handle.Instance->CCR2 = 0;
+    g_atimx_handle.Instance->CCR3 = g_bldc_motor1.pwm_duty;
+
+    HAL_GPIO_WritePin(M1_LOW_SIDE_V_PORT,M1_LOW_SIDE_V_PIN,GPIO_PIN_SET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_U_PORT,M1_LOW_SIDE_U_PIN,GPIO_PIN_RESET);
+    HAL_GPIO_WritePin(M1_LOW_SIDE_W_PORT,M1_LOW_SIDE_W_PIN,GPIO_PIN_RESET);
+}
+
+
+
+

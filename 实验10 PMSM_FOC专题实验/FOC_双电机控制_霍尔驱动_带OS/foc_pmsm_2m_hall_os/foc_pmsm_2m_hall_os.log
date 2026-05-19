@@ -1,0 +1,925 @@
+2022-04-15 16:51:31,259 DEBUG [Main.lambda$run$0] Arguments: [-ioc, F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.ioc, -xdm, F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.wb_def]
+2022-04-15 16:51:31,266 DEBUG [ArgsValue.readPropertiesFile] [AppConfig] pack.source = "F:\MC_SDK_5.4.4\Middlewares\ST\MotorControl" 
+2022-04-15 16:51:31,267 DEBUG [ArgsValue.readPropertiesFile] [UserConfig] do not exist in "C:\Users\57148\.st_motor_control\wb2mx.properties" 
+2022-04-15 16:51:31,267 DEBUG [ArgsValue.getConfigProperties] pack.source = "../../../../Middlewares/ST/MotorControl"
+2022-04-15 16:51:31,283 DEBUG [ArgsValue.lambda$retrieve$2] CLI_ARG[xdm]: F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.wb_def
+2022-04-15 16:51:31,284 DEBUG [ArgsValue.lambda$retrieve$2] CLI_ARG[ioc]: F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.ioc
+2022-04-15 16:51:31,287 DEBUG [ArgsValue.retrieve] {xdm=F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.wb_def, updftl=templates/wb_ioc_mc-middleware.ftl, mx_timeout=-1, exp=templates/wb-defines_where_and_what.txt, ioc=F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.ioc, pack=../../../../Middlewares/ST/MotorControl, ftl=templates/wb_ioc_template.ftl}
+2022-04-15 16:51:31,403 DEBUG [Main.run] Targeted MCU family = F4
+2022-04-15 16:51:31,458 DEBUG [Main.run] Minimum associated CubeMx to the `F4` targeted MCU family is `4.25.0-a0`
+2022-04-15 16:51:31,489 DEBUG [WindowsCubeMxFinder.lambda$findThem$2] Found 64-bit subkey HKEY_LOCAL_MACHINE\~~~\Uninstall\STM32CubeMX
+2022-04-15 16:51:31,511 DEBUG [CubeMxCtx.EXE_version] Loaded path: 'F:\foc_app\cubemx\STM32CubeMX.exe'
+2022-04-15 16:51:31,512 DEBUG [CubeMxCtx.EXE_version] Loaded updater jar: 'F:\foc_app\cubemx\plugins\updater.jar'
+2022-04-15 16:51:31,540 DEBUG [CubeMxCtx.EXE_version] Loaded path: 'F:\foc_app\cubemx\STM32CubeMX.exe'
+2022-04-15 16:51:31,540 DEBUG [CubeMxCtx.EXE_version] Loaded updater jar: 'F:\foc_app\cubemx\plugins\updater.jar'
+2022-04-15 16:51:31,568 DEBUG [CubeMxCtx.EXE_version] Loaded path: 'F:\foc_app\cubemx\STM32CubeMX.exe'
+2022-04-15 16:51:31,568 DEBUG [CubeMxCtx.EXE_version] Loaded updater jar: 'F:\foc_app\cubemx\plugins\updater.jar'
+2022-04-15 16:51:34,644 DEBUG [CubeMxCtx.EXE_version] Loaded path: 'F:\foc_app\cubemx\STM32CubeMX.exe'
+2022-04-15 16:51:34,645 DEBUG [CubeMxCtx.EXE_version] Loaded updater jar: 'F:\foc_app\cubemx\plugins\updater.jar'
+2022-04-15 16:51:34,733 DEBUG [EnvironmentChecker.checkPack] STM32CubeMX.Version: 6.1.1-RC2
+2022-04-15 16:51:34,774 DEBUG [MxUpdaterFactory.lambda$create$2] failed first attempt to instantiate MxUpdater (v_27)
+2022-04-15 16:51:35,162 DEBUG [MxUpdaterFactory.lambda$create$3] Updater instantiated
+2022-04-15 16:51:35,167 DEBUG [MxUpdater.lambda$whait_while_busy$12] MxUpdater still busy - await for 50 milliseconds before to retry
+2022-04-15 16:51:35,217 DEBUG [MxUpdater.lambda$whait_while_busy$12] MxUpdater still busy - await for 50 milliseconds before to retry
+2022-04-15 16:51:35,267 DEBUG [MxUpdater.lambda$whait_while_busy$12] MxUpdater no more busy
+2022-04-15 16:51:35,268 DEBUG [MxUpdaterFactory.lambda$create$4] Updater initialization complete
+2022-04-15 16:51:35,270 DEBUG [MxUpdaterValidator.lambda$getVerifiedRepositoryFolder$e68017fb$1] Repository Folder Exist: C:\Users\57148\STM32Cube\Repository
+2022-04-15 16:51:35,273 DEBUG [RetrieveFirmwareVersion.from_PackConfig_xfile] Looking for version from MotorControl_Configs.xml: F:\MC_SDK_5.4.4\Middlewares\ST\MotorControl\MotorControl_Configs.xml
+2022-04-15 16:51:35,285 DEBUG [RetrieveFirmwareVersion.minimum_supporte_version] minimum_supporte_version MotorControlFirmware.Version: 5.4.3
+2022-04-15 16:51:35,288 DEBUG [PackInfoFactory.deploy_MCPack_to_MxRepo] Deployment strategy class: VersionedFolderStyle_MCPackDeployer
+2022-04-15 16:51:35,288 DEBUG [PackInfoFactory.deploy_MCPack_to_MxRepo] Expected MC Pack 5.4.4-Full already deployed
+2022-04-15 16:51:35,308 DEBUG [DataSetUpdater.update] Updating data set
+2022-04-15 16:51:35,309 DEBUG [DataSetUpdater.update] Update done
+2022-04-15 16:51:35,309 INFO  [IocGenerator.logModulesVersionInfo] Version info: 
+2022-04-15 16:51:35,313 INFO  [IocGenerator.logModulesVersionInfo]   MC Workbench       : 5.4.4.20160
+2022-04-15 16:51:35,314 INFO  [IocGenerator.logModulesVersionInfo]   WB_to_Mx           : 1.1.0.template-20-04-17
+2022-04-15 16:51:35,314 INFO  [IocGenerator.logModulesVersionInfo]   STM32CubeMX        : 6.1.1
+2022-04-15 16:51:35,315 INFO  [IocGenerator.logModulesVersionInfo]   MC Firmware Library: 5.4.4-Full
+2022-04-15 16:51:35,315 INFO  [IocGenerator.logModulesVersionInfo] Generation options: 
+2022-04-15 16:51:35,315 INFO  [IocGenerator.logModulesVersionInfo]   Target Toolchain   : Keil MDK-ARM V5
+2022-04-15 16:51:35,316 INFO  [IocGenerator.logModulesVersionInfo]   Target Driver      : HAL - Hardware Abstraction Layer
+2022-04-15 16:51:35,316 INFO  [IocGenerator.logModulesVersionInfo]   Target STM32 FW    : Latest
+
+2022-04-15 16:51:35,318 DEBUG [IocGenerator.process] Updating ioc file: F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.ioc
+2022-04-15 16:51:35,357 DEBUG [IocGenerator.createOutput] Generating file from template templates\wb_ioc_mc-middleware.ftl
+2022-04-15 16:51:35,823 DEBUG [IocGenerator.process] Updated ioc file F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.ioc
+2022-04-15 16:51:35,826 INFO  [LineInfo_to_exitCode.log_LineInfo] Updated ioc: F:\foc_project\foc_pmsm_2m_hall_os\foc_pmsm_2m_hall_os.ioc
+2022-04-15 16:51:35,857 INFO  [Wb2MxProcess.lambda$create_extSettings_file_in$82c805cd$1] Generated F:\foc_project\foc_pmsm_2m_hall_os\.extSettings
+2022-04-15 16:51:36,026 DEBUG [CubeMxRunner.create_code_generation_script_for] Generated CubeMx script file: C:\Users\57148\AppData\Local\Temp\WB_to_Mx-focpmsmmhallos-5147230778005409490.script
+2022-04-15 16:51:36,033 DEBUG [SignalCatcher.listenTo] Listen to signal INT
+2022-04-15 16:51:36,033 DEBUG [SignalCatcher.listenTo] Listen to signal TERM
+2022-04-15 16:51:36,034 INFO  [CubeMxRunner.run$] Code generation started
+2022-04-15 16:51:36,235 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,233 [INFO] MicroXplorer:77 - [MX] MX Start == 803608127302500
+2022-04-15 16:51:36,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,235 [INFO] MicroXplorer:565 - Detected Java Version = 1.8.0_271
+2022-04-15 16:51:36,240 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,240 [INFO] ApplicationProperties:181 - Using Application install path: F:\foc_app\cubemx
+2022-04-15 16:51:36,256 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,254 [INFO] DbMcusXml:71 - Set database path to: F:\foc_app\cubemx\\db\/mcu/
+2022-04-15 16:51:36,260 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,259 [INFO] DbBoardsPdsc:57 - Set plugin database path to: F:\foc_app\cubemx\\db\/plugins/boardmanager/
+2022-04-15 16:51:36,260 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,260 [INFO] DbMcus:259 - Set plugin images path to: F:\foc_app\cubemx\\db\/plugins/mcufinder/images/
+2022-04-15 16:51:36,261 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,260 [INFO] DbBoards:265 - Set plugin images path to: F:\foc_app\cubemx\\db\/plugins/mcufinder/images/
+2022-04-15 16:51:36,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,263 [INFO] DbExamples:329 - Set plugin images path to: F:\foc_app\cubemx\\db\/plugins/mcufinder/images/
+2022-04-15 16:51:36,264 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,263 [INFO] McuFinderGlobals:40 - Set McuFinder mode to 1 (CubeMX integrated)
+2022-04-15 16:51:36,270 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,269 [INFO] DbMcusDocs:112 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:36,271 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,271 [INFO] DbMcusJson:63 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:36,272 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,272 [INFO] DbBoardsDocs:112 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:36,273 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,273 [INFO] DbBoardsJson:56 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:36,321 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,320 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/cs/
+2022-04-15 16:51:36,324 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,324 [INFO] DbExamplesSqlite:699 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:36,474 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,472 [INFO] RulesReader:52 - Compatibility file has been processed (228 Rules)
+2022-04-15 16:51:36,504 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:36,504 [INFO] STM32CubeMX:31 - Starting STM32CubeMX
+2022-04-15 16:51:37,023 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,023 [INFO] MainPanel:190 - HeapMemory: 128974848
+2022-04-15 16:51:37,135 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,134 [INFO] DbMcusXml:71 - Set database path to: F:\foc_app\cubemx\\db\/mcu/
+2022-04-15 16:51:37,135 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,134 [INFO] DbBoardsPdsc:57 - Set plugin database path to: F:\foc_app\cubemx\\db\/plugins/boardmanager/
+2022-04-15 16:51:37,135 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,135 [INFO] DbMcus:259 - Set plugin images path to: F:\foc_app\cubemx\\db\/plugins/mcufinder/images/
+2022-04-15 16:51:37,135 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,135 [INFO] DbBoards:265 - Set plugin images path to: F:\foc_app\cubemx\\db\/plugins/mcufinder/images/
+2022-04-15 16:51:37,136 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,135 [INFO] DbExamples:329 - Set plugin images path to: F:\foc_app\cubemx\\db\/plugins/mcufinder/images/
+2022-04-15 16:51:37,136 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,136 [INFO] DbMcusDocs:112 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:37,136 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,136 [INFO] DbMcusJson:63 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:37,137 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,136 [INFO] DbBoardsDocs:112 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:37,137 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,137 [INFO] DbBoardsJson:56 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:37,138 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,137 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/cs/
+2022-04-15 16:51:37,138 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,138 [INFO] DbExamplesSqlite:699 - Set database path to: C:\Users\57148\.stmcufinder\plugins\mcufinder//mcu/
+2022-04-15 16:51:37,157 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,157 [INFO] ApplicationProperties:181 - Using Application install path: F:\foc_app\cubemx
+2022-04-15 16:51:37,159 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,158 [INFO] PluginManage:178 - Search for loadable plugins [exclusion list=, ]
+2022-04-15 16:51:37,160 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:37,160 [INFO] PluginManage:292 - Check plugin analytics
+2022-04-15 16:51:46,458 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,457 [INFO] AnalyticsPlugin:225 - Accepted Software Licenses: STM32CubeMX.5.5.0,STM32CubeMX.6.1.1
+2022-04-15 16:51:46,458 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,458 [INFO] AnalyticsPlugin:227 - Accepted CMSIS Pack Licenses: 
+2022-04-15 16:51:46,459 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,458 [INFO] AnalyticsPlugin:229 - Accepted Firmware Licenses: 
+2022-04-15 16:51:46,459 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,458 [INFO] PluginManage:342 - Loaded plugin analytics (category:tool,tabindex:-1)
+2022-04-15 16:51:46,460 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,458 [INFO] PluginManage:292 - Check plugin clock
+2022-04-15 16:51:46,468 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,467 [INFO] PluginManage:342 - Loaded plugin clock (category:base,tabindex:2)
+2022-04-15 16:51:46,468 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,468 [INFO] PluginManage:292 - Check plugin ddr
+2022-04-15 16:51:46,506 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,505 [INFO] PluginManage:342 - Loaded plugin ddr (category:tool,tabindex:6)
+2022-04-15 16:51:46,506 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,505 [INFO] PluginManage:292 - Check plugin filemanager
+2022-04-15 16:51:46,619 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,619 [INFO] PluginManage:342 - Loaded plugin filemanager (category:base,tabindex:10)
+2022-04-15 16:51:46,620 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,619 [INFO] PluginManage:292 - Check plugin ipmanager
+2022-04-15 16:51:46,635 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,634 [INFO] PluginManage:342 - Loaded plugin ipmanager (category:base,tabindex:5)
+2022-04-15 16:51:46,635 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,634 [INFO] PluginManage:292 - Check plugin pinoutandconfiguration
+2022-04-15 16:51:46,643 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,643 [INFO] PluginManage:342 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2022-04-15 16:51:46,644 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,643 [INFO] PluginManage:292 - Check plugin pinoutconfig
+2022-04-15 16:51:46,722 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,721 [INFO] PluginManage:342 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2022-04-15 16:51:46,722 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,722 [INFO] PluginManage:292 - Check plugin power
+2022-04-15 16:51:46,734 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,734 [INFO] PluginManage:342 - Loaded plugin power (category:power,tabindex:4)
+2022-04-15 16:51:46,735 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,734 [INFO] PluginManage:292 - Check plugin projectmanager
+2022-04-15 16:51:46,802 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,801 [INFO] PluginManage:342 - Loaded plugin projectmanager (category:projectmanager,tabindex:3)
+2022-04-15 16:51:46,802 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,802 [INFO] PluginManage:292 - Check plugin thirdparty
+2022-04-15 16:51:46,907 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,907 [INFO] PluginManage:342 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2022-04-15 16:51:46,908 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,907 [INFO] PluginManage:292 - Check plugin tools
+2022-04-15 16:51:46,908 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,907 [INFO] IntegrityCheckThread:61 - entering critical section [integrity check]
+2022-04-15 16:51:46,908 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,908 [INFO] ThirdPartyUpdaterWithRetryManager:56 - Updater plugin not ready yet. [1/15]
+2022-04-15 16:51:46,910 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,910 [INFO] PluginManage:342 - Loaded plugin tools (category:base,tabindex:7)
+2022-04-15 16:51:46,911 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:46,910 [INFO] PluginManage:292 - Check plugin tutovideos
+2022-04-15 16:51:47,109 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,108 [INFO] PluginManage:342 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2022-04-15 16:51:47,109 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,109 [INFO] PluginManage:292 - Check plugin updater
+2022-04-15 16:51:47,122 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,122 [INFO] PluginManage:342 - Loaded plugin updater (category:base,tabindex:12)
+2022-04-15 16:51:47,123 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,123 [INFO] PluginManage:265 - PluginManage : Loaded plugins [13]
+2022-04-15 16:51:47,298 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,298 [INFO] PinOutPanel:1434 - setPackage(No Configuration,No Configuration)
+2022-04-15 16:51:47,380 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,379 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,380 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,380 [INFO] PluginManager:203 - loadIPPluginJar : add adc
+2022-04-15 16:51:47,382 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,382 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,383 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,382 [INFO] PluginManager:203 - loadIPPluginJar : add aes
+2022-04-15 16:51:47,385 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,384 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,385 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,385 [INFO] PluginManager:203 - loadIPPluginJar : add can
+2022-04-15 16:51:47,386 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,386 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,387 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,386 [INFO] PluginManager:203 - loadIPPluginJar : add comp
+2022-04-15 16:51:47,388 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,388 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,389 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,388 [INFO] PluginManager:203 - loadIPPluginJar : add cryp
+2022-04-15 16:51:47,390 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,390 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,391 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,390 [INFO] PluginManager:203 - loadIPPluginJar : add dfsdm
+2022-04-15 16:51:47,395 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,394 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,395 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,395 [INFO] PluginManager:203 - loadIPPluginJar : add dma
+2022-04-15 16:51:47,396 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,396 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,397 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,396 [INFO] PluginManager:203 - loadIPPluginJar : add fatfs
+2022-04-15 16:51:47,400 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,399 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,400 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,399 [INFO] PluginManager:203 - loadIPPluginJar : add fmc
+2022-04-15 16:51:47,405 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,404 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,405 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,405 [INFO] PluginManager:203 - loadIPPluginJar : add freertos
+2022-04-15 16:51:47,406 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,406 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,406 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,406 [INFO] PluginManager:203 - loadIPPluginJar : add genericplugin
+2022-04-15 16:51:47,408 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,408 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,408 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,408 [INFO] PluginManager:203 - loadIPPluginJar : add gfxmmu
+2022-04-15 16:51:47,412 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,411 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,412 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,412 [INFO] PluginManager:203 - loadIPPluginJar : add gic
+2022-04-15 16:51:47,415 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,414 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,415 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,415 [INFO] PluginManager:203 - loadIPPluginJar : add gpio
+2022-04-15 16:51:47,417 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,416 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,417 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,417 [INFO] PluginManager:203 - loadIPPluginJar : add gtzc
+2022-04-15 16:51:47,419 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,418 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,419 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,419 [INFO] PluginManager:203 - loadIPPluginJar : add hash
+2022-04-15 16:51:47,421 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,421 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,422 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,421 [INFO] PluginManager:203 - loadIPPluginJar : add i2c
+2022-04-15 16:51:47,423 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,423 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,423 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,423 [INFO] PluginManager:203 - loadIPPluginJar : add i2s
+2022-04-15 16:51:47,427 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,426 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,427 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,426 [INFO] PluginManager:203 - loadIPPluginJar : add ipddr
+2022-04-15 16:51:47,429 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,428 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,429 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,429 [INFO] PluginManager:203 - loadIPPluginJar : add lorawan
+2022-04-15 16:51:47,430 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,430 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,430 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,430 [INFO] PluginManager:203 - loadIPPluginJar : add ltdc
+2022-04-15 16:51:47,433 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,432 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,433 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,433 [INFO] PluginManager:203 - loadIPPluginJar : add mdma
+2022-04-15 16:51:47,435 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,435 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,436 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,435 [INFO] PluginManager:203 - loadIPPluginJar : add nvic
+2022-04-15 16:51:47,437 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,437 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,438 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,437 [INFO] PluginManager:203 - loadIPPluginJar : add opamp
+2022-04-15 16:51:47,441 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,441 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,441 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,441 [INFO] PluginManager:203 - loadIPPluginJar : add openamp
+2022-04-15 16:51:47,443 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,443 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,443 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,443 [INFO] PluginManager:203 - loadIPPluginJar : add pdm2pcm
+2022-04-15 16:51:47,447 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,447 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,449 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,449 [INFO] PluginManager:203 - loadIPPluginJar : add plateformsettings
+2022-04-15 16:51:47,451 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,451 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,451 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,451 [INFO] PluginManager:203 - loadIPPluginJar : add quadspi
+2022-04-15 16:51:47,453 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,453 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,454 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,453 [INFO] PluginManager:203 - loadIPPluginJar : add resmgrutility
+2022-04-15 16:51:47,456 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,455 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,456 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,456 [INFO] PluginManager:203 - loadIPPluginJar : add sai
+2022-04-15 16:51:47,458 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,457 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,458 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,458 [INFO] PluginManager:203 - loadIPPluginJar : add spi
+2022-04-15 16:51:47,461 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,460 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,461 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,461 [INFO] PluginManager:203 - loadIPPluginJar : add stm32_wpan
+2022-04-15 16:51:47,463 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,462 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,463 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,462 [INFO] PluginManager:203 - loadIPPluginJar : add tim
+2022-04-15 16:51:47,502 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,501 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,503 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,502 [INFO] PluginManager:203 - loadIPPluginJar : add touchsensing
+2022-04-15 16:51:47,505 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,504 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,505 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,505 [INFO] PluginManager:203 - loadIPPluginJar : add tracer_emb
+2022-04-15 16:51:47,506 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,506 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,507 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,506 [INFO] PluginManager:203 - loadIPPluginJar : add ts
+2022-04-15 16:51:47,508 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,508 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,508 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,508 [INFO] PluginManager:203 - loadIPPluginJar : add tsc
+2022-04-15 16:51:47,509 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,509 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,510 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,509 [INFO] PluginManager:203 - loadIPPluginJar : add ucpd
+2022-04-15 16:51:47,512 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,511 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:51:47,512 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,512 [INFO] PluginManager:203 - loadIPPluginJar : add usart
+2022-04-15 16:51:47,539 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,538 [INFO] Updater:1002 - Updater Version found : 6.1.1
+2022-04-15 16:51:47,556 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,555 [INFO] ApplicationProperties:181 - Using Application install path: F:\foc_app\cubemx
+2022-04-15 16:51:47,643 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,643 [INFO] MainUpdater:2644 - connection check result : 10
+2022-04-15 16:51:47,644 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,644 [INFO] MainUpdater:249 - Updater Check For Update Now.
+2022-04-15 16:51:47,644 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,644 [INFO] MicroXplorer:415 - Change Database Version : DB.6.0.10
+2022-04-15 16:51:47,714 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:47,714 [INFO] CheckServerUpdateThread:102 - End of CheckServer Thread
+2022-04-15 16:51:48,069 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:48,068 [INFO] HomeAdPanel:51 - Auto-refresh data requested => check proxy status ongoing
+2022-04-15 16:51:48,135 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:48,135 [INFO] LoadUrlFilesThread:162 - End of LoadServerUrlFiles without Thread
+2022-04-15 16:51:48,143 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:48,142 [INFO] DetailPanel:344 - Set advertising image to C:/Users/57148/STM32Cube/Repository/\stm32cubemx-promo_image.jpg
+2022-04-15 16:51:48,146 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:48,145 [INFO] LoadUrlFilesThread:162 - End of LoadServerUrlFiles without Thread
+2022-04-15 16:51:48,146 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:48,146 [INFO] DetailPanel:344 - Set advertising image to C:/Users/57148/STM32Cube/Repository/\stm32cubemx-promo_image.jpg
+2022-04-15 16:51:48,195 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:48,195 [INFO] MicroXplorer:385 - Change Database Path : 
+2022-04-15 16:51:48,196 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:48,195 [INFO] MicroXplorer:415 - Change Database Version : DB.6.0.10
+2022-04-15 16:51:50,822 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:50,822 [INFO] ThirdParty:887 - Integrity check success = true
+2022-04-15 16:51:50,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:50,822 [INFO] IntegrityCheckThread:75 - exiting critical section [integrity check]
+2022-04-15 16:51:50,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:50,822 [INFO] IntegrityCheckThread:78 - End integrity checks thread
+2022-04-15 16:51:50,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:50,822 [INFO] ThirdParty:785 - entering critical section [close project]
+2022-04-15 16:51:50,824 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:50,823 [INFO] ThirdParty:796 - exiting critical section [close project]
+2022-04-15 16:51:50,826 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:50,826 [INFO] PinOutPanel:1434 - setPackage(No Configuration,No Configuration)
+2022-04-15 16:51:50,934 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:50,934 [INFO] MainFrame:167 - [MX] HOME_PANEL == 803622828970200
+2022-04-15 16:51:50,946 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:50,945 [INFO] HomeAdPanel:149 - scale :0.9666048237476809
+2022-04-15 16:51:51,025 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:51,025 [INFO] MicroXplorer:385 - Change Database Path : 
+2022-04-15 16:51:51,025 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:51,025 [INFO] MicroXplorer:415 - Change Database Version : DB.6.0.10
+2022-04-15 16:51:51,026 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:51,025 [INFO] ThirdParty:785 - entering critical section [close project]
+2022-04-15 16:51:51,026 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:51,025 [INFO] ThirdParty:796 - exiting critical section [close project]
+2022-04-15 16:51:51,027 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:51,027 [INFO] PinOutPanel:1434 - setPackage(No Configuration,No Configuration)
+2022-04-15 16:51:51,043 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:51,043 [INFO] UtilMem:74 - Begin LoadConfig() Used Memory: 174189160 Bytes (257949696)
+2022-04-15 16:51:51,052 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:51,052 [INFO] OpenFileManager:274 - Change cursor
+2022-04-15 16:51:55,762 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:55,762 [INFO] RtosManager:464 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2022-04-15 16:51:55,762 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:55,762 [INFO] RtosManager:464 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2022-04-15 16:51:55,762 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:55,762 [INFO] RtosManager:464 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2022-04-15 16:51:55,763 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:55,762 [INFO] RtosManager:464 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2022-04-15 16:51:56,128 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,127 [INFO] RtosManager:778 - Current active RTOS is FREERTOS [Cortex-M4NS]
+2022-04-15 16:51:56,135 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,134 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (ADC1) : Invalid parameter (EnableInjectedConversion)
+2022-04-15 16:51:56,137 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,136 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (ADC1) : Invalid parameter (EnableRegularConversion)
+2022-04-15 16:51:56,138 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,137 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (ADC1) : Invalid parameter (OffsetNumber)
+2022-04-15 16:51:56,138 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,138 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (ADC1) : Invalid parameter (OffsetNumber)
+2022-04-15 16:51:56,138 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,138 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (ADC1) : Invalid parameter (OffsetNumber)
+2022-04-15 16:51:56,138 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,138 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (ADC1) : Invalid parameter (OffsetNumber)
+2022-04-15 16:51:56,140 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,140 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (ADC2) : Invalid parameter (EnableInjectedConversion)
+2022-04-15 16:51:56,141 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,141 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (ADC2) : Invalid parameter (EnableRegularConversion)
+2022-04-15 16:51:56,194 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,194 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ADC_AHBPERIPH)
+2022-04-15 16:51:56,195 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,194 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ADC_AHBPERIPH2)
+2022-04-15 16:51:56,195 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,195 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ADC_CLOCK_WB_FREQ)
+2022-04-15 16:51:56,195 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,195 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ADC_CLOCK_WB_FREQ2)
+2022-04-15 16:51:56,196 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,195 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (BKIN1_FILTER)
+2022-04-15 16:51:56,196 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,196 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (BKIN1_FILTER2)
+2022-04-15 16:51:56,196 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,196 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (BKIN2_FILTER)
+2022-04-15 16:51:56,196 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,196 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (BKIN2_FILTER2)
+2022-04-15 16:51:56,197 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,196 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (BRKIN_GPIO_AF)
+2022-04-15 16:51:56,197 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,196 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (BRKIN_GPIO_AF2)
+2022-04-15 16:51:56,197 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,196 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (BRKIN2_GPIO_AF)
+2022-04-15 16:51:56,197 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,197 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (BRKIN2_GPIO_AF2)
+2022-04-15 16:51:56,198 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,197 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (CCMRAM_ENABLED)
+2022-04-15 16:51:56,198 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,197 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (CLOCK_FREQUENCY)
+2022-04-15 16:51:56,198 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,197 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (CLOCK_SOURCE)
+2022-04-15 16:51:56,198 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,197 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (CPU_CLK_168_MHZ)
+2022-04-15 16:51:56,198 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,198 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (CTRBDID2)
+2022-04-15 16:51:56,199 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,198 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Parameter (CURRENT_READING_TOPOLOGY2) has invalid value (THREE_SHUNT_INDEPENDENT_RESOURCES2)
+2022-04-15 16:51:56,199 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,198 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DAC_FUNCTIONALITY2)
+2022-04-15 16:51:56,199 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,198 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DAC_TIMER_CH1_GPIO_PIN2)
+2022-04-15 16:51:56,199 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,198 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DAC_TIMER_CH1_GPIO_PORT2)
+2022-04-15 16:51:56,200 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,198 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DAC_TIMER_CH2_GPIO_PIN2)
+2022-04-15 16:51:56,200 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,199 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DAC_TIMER_CH2_GPIO_PORT2)
+2022-04-15 16:51:56,200 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,199 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DAC_TIMER_REMAPPING)
+2022-04-15 16:51:56,200 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,199 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DAC_TIMER_REMAPPING2)
+2022-04-15 16:51:56,201 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,199 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DAC_TIMER_SELECTION2)
+2022-04-15 16:51:56,201 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,199 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DC_CURRENT_RS_MEAS)
+2022-04-15 16:51:56,201 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,199 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DC_CURRENT_RS_MEAS2)
+2022-04-15 16:51:56,201 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,200 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DEBUG_DAC_CH12)
+2022-04-15 16:51:56,201 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,200 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DEBUG_DAC_CH22)
+2022-04-15 16:51:56,202 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,200 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DEFAULT_DAC_CHANNEL_12)
+2022-04-15 16:51:56,202 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,200 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DEFAULT_DAC_CHANNEL_22)
+2022-04-15 16:51:56,202 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,200 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DEFAULT_DAC_MOTOR)
+2022-04-15 16:51:56,202 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,200 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DEFAULT_DAC_MOTOR2)
+2022-04-15 16:51:56,202 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,201 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (DRIVES_NUMBER_SELECTION)
+2022-04-15 16:51:56,203 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,201 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EMERGENCY_STOP_GPIO_PIN)
+2022-04-15 16:51:56,203 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,201 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EMERGENCY_STOP_GPIO_PIN2)
+2022-04-15 16:51:56,203 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,201 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EMERGENCY_STOP_GPIO_PORT)
+2022-04-15 16:51:56,203 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,201 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EMERGENCY_STOP_GPIO_PORT2)
+2022-04-15 16:51:56,204 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,201 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EMERGENCY2_STOP_GPIO_PIN)
+2022-04-15 16:51:56,204 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,202 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EMERGENCY2_STOP_GPIO_PIN2)
+2022-04-15 16:51:56,204 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,202 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EMERGENCY2_STOP_GPIO_PORT)
+2022-04-15 16:51:56,204 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,202 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EMERGENCY2_STOP_GPIO_PORT2)
+2022-04-15 16:51:56,205 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,202 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_A_GPIO_PIN)
+2022-04-15 16:51:56,205 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,202 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_A_GPIO_PIN2)
+2022-04-15 16:51:56,205 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,202 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_A_GPIO_PORT)
+2022-04-15 16:51:56,205 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,202 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_A_GPIO_PORT2)
+2022-04-15 16:51:56,205 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,203 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_B_GPIO_PIN)
+2022-04-15 16:51:56,206 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,203 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_B_GPIO_PIN2)
+2022-04-15 16:51:56,206 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,203 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_B_GPIO_PORT)
+2022-04-15 16:51:56,206 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,203 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_B_GPIO_PORT2)
+2022-04-15 16:51:56,206 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,204 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_INVERT_SPEED)
+2022-04-15 16:51:56,207 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,204 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_INVERT_SPEED2)
+2022-04-15 16:51:56,207 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,204 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_TIMER_REMAPPING)
+2022-04-15 16:51:56,207 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,204 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENC_TIMER_REMAPPING2)
+2022-04-15 16:51:56,207 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,204 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENCODER_AVAILABLE)
+2022-04-15 16:51:56,207 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,204 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (ENCODER_AVAILABLE2)
+2022-04-15 16:51:56,208 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,205 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EXT_CLK_8_MHZ)
+2022-04-15 16:51:56,208 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,205 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (EXT_CLOCK_FREQUENCY)
+2022-04-15 16:51:56,208 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,205 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (FEEDBACK_NET_FILTERING)
+2022-04-15 16:51:56,208 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,205 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (FEEDBACK_NET_FILTERING2)
+2022-04-15 16:51:56,208 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,205 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (FREQ_RELATION22)
+2022-04-15 16:51:56,209 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,206 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H1_GPIO_PIN)
+2022-04-15 16:51:56,209 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,206 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H1_GPIO_PIN2)
+2022-04-15 16:51:56,209 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,206 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H1_GPIO_PORT)
+2022-04-15 16:51:56,209 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,206 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H1_GPIO_PORT2)
+2022-04-15 16:51:56,210 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,206 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H2_GPIO_PIN)
+2022-04-15 16:51:56,210 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,206 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H2_GPIO_PIN2)
+2022-04-15 16:51:56,210 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,207 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H2_GPIO_PORT)
+2022-04-15 16:51:56,210 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,207 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H2_GPIO_PORT2)
+2022-04-15 16:51:56,210 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,207 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H3_GPIO_PIN)
+2022-04-15 16:51:56,211 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,207 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H3_GPIO_PIN2)
+2022-04-15 16:51:56,211 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,207 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H3_GPIO_PORT)
+2022-04-15 16:51:56,211 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,208 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (H3_GPIO_PORT2)
+2022-04-15 16:51:56,211 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,208 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HALL_SENSORS_AVAILABLE)
+2022-04-15 16:51:56,211 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,208 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HALL_SENSORS_AVAILABLE2)
+2022-04-15 16:51:56,212 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,208 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HALL_TIMER_REMAPPING)
+2022-04-15 16:51:56,212 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,208 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HALL_TIMER_REMAPPING2)
+2022-04-15 16:51:56,212 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,209 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_DEBUG_MODE)
+2022-04-15 16:51:56,212 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,209 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_DEBUG_MODE2)
+2022-04-15 16:51:56,212 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,209 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_IDH_DELAY)
+2022-04-15 16:51:56,213 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,209 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_IDH_DELAY2)
+2022-04-15 16:51:56,213 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,209 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_MAXANGLEDIFF)
+2022-04-15 16:51:56,213 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,209 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_MAXANGLEDIFF2)
+2022-04-15 16:51:56,213 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,210 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_RESTART_RPM_TH)
+2022-04-15 16:51:56,213 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,210 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_RESTART_RPM_TH2)
+2022-04-15 16:51:56,213 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,210 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_RESTARTTIMESEC)
+2022-04-15 16:51:56,213 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,210 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_RESTARTTIMESEC2)
+2022-04-15 16:51:56,213 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,210 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_REVERT_DIRECTION)
+2022-04-15 16:51:56,214 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,210 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_REVERT_DIRECTION2)
+2022-04-15 16:51:56,214 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,211 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_STEPANGLE)
+2022-04-15 16:51:56,214 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,211 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_STEPANGLE2)
+2022-04-15 16:51:56,214 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,211 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_STO_RPM_TH2)
+2022-04-15 16:51:56,214 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,211 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_WAITAFTERNS22)
+2022-04-15 16:51:56,214 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,211 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_WAITSYNCH)
+2022-04-15 16:51:56,214 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,211 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_WAITSYNCH2)
+2022-04-15 16:51:56,215 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,211 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_WAITTRACK)
+2022-04-15 16:51:56,215 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,212 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HFI_WAITTRACK2)
+2022-04-15 16:51:56,215 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,212 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HIGH_SIDE_BRAKE_STATE)
+2022-04-15 16:51:56,215 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,212 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HIGH_SIDE_BRAKE_STATE2)
+2022-04-15 16:51:56,215 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,212 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HW_COMPLEMENTED_LOW_SIDE)
+2022-04-15 16:51:56,215 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,212 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (HW_COMPLEMENTED_LOW_SIDE2)
+2022-04-15 16:51:56,216 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,213 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Parameter (INRUSH_CURRLIMIT_AT_POWER_ON) has invalid value (true)
+2022-04-15 16:51:56,216 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,213 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Parameter (INRUSH_CURRLIMIT_AT_POWER_ON2) has invalid value (false)
+2022-04-15 16:51:56,216 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,213 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (INRUSH_CURRLIMIT_GPIO_PIN)
+2022-04-15 16:51:56,216 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,213 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (INRUSH_CURRLIMIT_GPIO_PIN2)
+2022-04-15 16:51:56,216 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,213 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (INRUSH_CURRLIMIT_GPIO_PORT)
+2022-04-15 16:51:56,217 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,213 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (INRUSH_CURRLIMIT_GPIO_PORT2)
+2022-04-15 16:51:56,217 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,213 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (IPs)
+2022-04-15 16:51:56,217 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,214 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (LCD_JOYSTICK_FUNCTIONALITY)
+2022-04-15 16:51:56,217 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,214 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (LCD_MODE)
+2022-04-15 16:51:56,218 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,214 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (LDLQ_RATIO)
+2022-04-15 16:51:56,218 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,214 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (LDLQ_RATIO2)
+2022-04-15 16:51:56,218 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,214 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (LOW_SIDE_BRAKE_STATE)
+2022-04-15 16:51:56,218 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,214 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (LOW_SIDE_BRAKE_STATE2)
+2022-04-15 16:51:56,219 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,215 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (MC_WORKBENCH_VERSION)
+2022-04-15 16:51:56,219 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,215 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (MCU)
+2022-04-15 16:51:56,219 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,215 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (MCU_TYPE)
+2022-04-15 16:51:56,219 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,215 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (MOTOR_TYPE)
+2022-04-15 16:51:56,219 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,215 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (MOTOR_TYPE2)
+2022-04-15 16:51:56,220 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,216 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_COMP_THRESHOLD)
+2022-04-15 16:51:56,220 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,216 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_COMP_THRESHOLD2)
+2022-04-15 16:51:56,220 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,216 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_FILTER)
+2022-04-15 16:51:56,221 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,216 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_FILTER2)
+2022-04-15 16:51:56,221 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,216 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_INVERTINGINPUT)
+2022-04-15 16:51:56,221 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,217 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_INVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,222 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,217 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_INVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,222 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,217 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_INVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,222 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,217 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_INVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,222 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,217 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_INVERTINGINPUT2)
+2022-04-15 16:51:56,223 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,218 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_NONINVERTINGINPUT)
+2022-04-15 16:51:56,223 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,218 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_NONINVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,223 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,218 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_NONINVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,223 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,218 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_NONINVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,223 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,218 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_NONINVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,224 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,218 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_NONINVERTINGINPUT2)
+2022-04-15 16:51:56,224 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,218 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT)
+2022-04-15 16:51:56,224 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,218 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT_GPIO_AF)
+2022-04-15 16:51:56,224 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,219 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT_GPIO_AF2)
+2022-04-15 16:51:56,224 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,219 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT_GPIO_PIN)
+2022-04-15 16:51:56,225 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,219 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT_GPIO_PIN2)
+2022-04-15 16:51:56,225 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,219 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT_GPIO_PORT)
+2022-04-15 16:51:56,225 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,219 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT_GPIO_PORT2)
+2022-04-15 16:51:56,225 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,219 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT_MODE)
+2022-04-15 16:51:56,225 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,220 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT_MODE2)
+2022-04-15 16:51:56,225 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,220 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUT2)
+2022-04-15 16:51:56,226 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,220 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUTPOL)
+2022-04-15 16:51:56,226 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,220 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCP_OUTPUTPOL2)
+2022-04-15 16:51:56,226 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,221 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_INVERTINGINPUT)
+2022-04-15 16:51:56,226 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,221 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_INVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,226 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,221 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_INVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,226 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,221 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_INVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,227 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,221 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_INVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,227 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,222 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_INVERTINGINPUT2)
+2022-04-15 16:51:56,227 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,222 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_NONINVERTINGINPUT)
+2022-04-15 16:51:56,227 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,222 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_NONINVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,227 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,222 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_NONINVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,228 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,223 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_NONINVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,228 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,223 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_NONINVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,228 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,223 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_NONINVERTINGINPUT2)
+2022-04-15 16:51:56,228 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,223 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT)
+2022-04-15 16:51:56,228 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,223 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT_GPIO_AF)
+2022-04-15 16:51:56,228 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,223 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT_GPIO_AF2)
+2022-04-15 16:51:56,229 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,223 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT_GPIO_PIN)
+2022-04-15 16:51:56,229 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,224 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT_GPIO_PIN2)
+2022-04-15 16:51:56,229 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,224 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT_GPIO_PORT)
+2022-04-15 16:51:56,229 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,224 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT_GPIO_PORT2)
+2022-04-15 16:51:56,229 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,225 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT_MODE)
+2022-04-15 16:51:56,229 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,225 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT_MODE2)
+2022-04-15 16:51:56,229 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,225 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUT2)
+2022-04-15 16:51:56,229 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,225 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUTPOL)
+2022-04-15 16:51:56,230 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,225 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPA_OUTPUTPOL2)
+2022-04-15 16:51:56,230 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,226 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_INVERTINGINPUT)
+2022-04-15 16:51:56,230 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,226 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_INVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,230 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,226 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_INVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,230 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,226 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_INVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,230 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,226 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_INVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,231 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,226 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_INVERTINGINPUT2)
+2022-04-15 16:51:56,231 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,227 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_NONINVERTINGINPUT)
+2022-04-15 16:51:56,231 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,227 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_NONINVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,231 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,227 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_NONINVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,231 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,227 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_NONINVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,231 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,227 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_NONINVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,232 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,227 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_NONINVERTINGINPUT2)
+2022-04-15 16:51:56,232 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,227 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT)
+2022-04-15 16:51:56,232 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,228 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT_GPIO_AF)
+2022-04-15 16:51:56,232 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,228 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT_GPIO_AF2)
+2022-04-15 16:51:56,232 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,228 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT_GPIO_PIN)
+2022-04-15 16:51:56,232 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,228 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT_GPIO_PIN2)
+2022-04-15 16:51:56,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,228 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT_GPIO_PORT)
+2022-04-15 16:51:56,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,228 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT_GPIO_PORT2)
+2022-04-15 16:51:56,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,228 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT_MODE)
+2022-04-15 16:51:56,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,229 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT_MODE2)
+2022-04-15 16:51:56,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,229 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUT2)
+2022-04-15 16:51:56,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,229 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUTPOL)
+2022-04-15 16:51:56,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,229 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPB_OUTPUTPOL2)
+2022-04-15 16:51:56,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,229 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_INVERTINGINPUT)
+2022-04-15 16:51:56,234 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,229 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_INVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,234 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,229 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_INVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,234 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,230 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_INVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,234 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,230 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_INVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,234 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,230 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_INVERTINGINPUT2)
+2022-04-15 16:51:56,234 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,230 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_NONINVERTINGINPUT)
+2022-04-15 16:51:56,235 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,231 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_NONINVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,235 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,231 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_NONINVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,235 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,231 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_NONINVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,235 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,231 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_NONINVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,235 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,231 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_NONINVERTINGINPUT2)
+2022-04-15 16:51:56,235 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,231 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT)
+2022-04-15 16:51:56,235 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,232 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT_GPIO_AF)
+2022-04-15 16:51:56,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,232 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT_GPIO_AF2)
+2022-04-15 16:51:56,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,232 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT_GPIO_PIN)
+2022-04-15 16:51:56,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,232 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT_GPIO_PIN2)
+2022-04-15 16:51:56,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,232 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT_GPIO_PORT)
+2022-04-15 16:51:56,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,232 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT_GPIO_PORT2)
+2022-04-15 16:51:56,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,232 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT_MODE)
+2022-04-15 16:51:56,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,233 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT_MODE2)
+2022-04-15 16:51:56,237 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,233 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUT2)
+2022-04-15 16:51:56,237 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,233 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUTPOL)
+2022-04-15 16:51:56,237 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,233 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OCPC_OUTPUTPOL2)
+2022-04-15 16:51:56,237 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,233 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_INVERTINGINPUT)
+2022-04-15 16:51:56,237 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,234 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_INVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,238 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,234 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_INVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,238 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,234 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_INVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,238 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,234 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_INVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,238 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,234 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_INVERTINGINPUT_MODE)
+2022-04-15 16:51:56,238 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,234 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_INVERTINGINPUT_MODE2)
+2022-04-15 16:51:56,239 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,234 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_INVERTINGINPUT2)
+2022-04-15 16:51:56,239 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,234 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_NONINVERTINGINPUT)
+2022-04-15 16:51:56,239 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,235 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_NONINVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,239 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,235 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_NONINVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,239 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,235 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_NONINVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,239 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,235 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_NONINVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,240 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,235 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_NONINVERTINGINPUT2)
+2022-04-15 16:51:56,240 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,235 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_OUT_GPIO_PIN)
+2022-04-15 16:51:56,240 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,235 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_OUT_GPIO_PIN2)
+2022-04-15 16:51:56,240 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,236 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_OUT_GPIO_PORT)
+2022-04-15 16:51:56,240 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,236 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_OUT_GPIO_PORT2)
+2022-04-15 16:51:56,240 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,236 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_PGACONNECT)
+2022-04-15 16:51:56,241 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,237 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_PGACONNECT2)
+2022-04-15 16:51:56,241 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,237 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_PGAGAIN)
+2022-04-15 16:51:56,241 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,237 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_PGAGAIN2)
+2022-04-15 16:51:56,241 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,237 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_TYPE_GAIN)
+2022-04-15 16:51:56,241 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,238 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP_TYPE_GAIN2)
+2022-04-15 16:51:56,242 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,238 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_INVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,242 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,238 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_INVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,242 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,238 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_INVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,242 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,239 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_INVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,242 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,239 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_INVERTINGINPUT_MODE)
+2022-04-15 16:51:56,243 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,239 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_INVERTINGINPUT_MODE2)
+2022-04-15 16:51:56,243 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,239 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_NONINVERTINGINPUT_PHA_GPIO_PIN)
+2022-04-15 16:51:56,243 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,240 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_NONINVERTINGINPUT_PHA_GPIO_PIN2)
+2022-04-15 16:51:56,243 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,240 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_NONINVERTINGINPUT_PHA_GPIO_PORT)
+2022-04-15 16:51:56,243 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,240 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_NONINVERTINGINPUT_PHA_GPIO_PORT2)
+2022-04-15 16:51:56,244 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,240 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_NONINVERTINGINPUT_PHB_GPIO_PIN)
+2022-04-15 16:51:56,244 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,240 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_NONINVERTINGINPUT_PHB_GPIO_PIN2)
+2022-04-15 16:51:56,244 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,241 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_NONINVERTINGINPUT_PHB_GPIO_PORT)
+2022-04-15 16:51:56,244 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,241 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_NONINVERTINGINPUT_PHB_GPIO_PORT2)
+2022-04-15 16:51:56,244 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,241 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_OUT_GPIO_PIN)
+2022-04-15 16:51:56,245 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,241 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_OUT_GPIO_PIN2)
+2022-04-15 16:51:56,245 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,241 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_OUT_GPIO_PORT)
+2022-04-15 16:51:56,245 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,241 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP1_OUT_GPIO_PORT2)
+2022-04-15 16:51:56,245 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_INVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,246 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_INVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,246 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_INVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,246 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_INVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,246 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_INVERTINGINPUT_MODE)
+2022-04-15 16:51:56,247 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_INVERTINGINPUT_MODE2)
+2022-04-15 16:51:56,247 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHA_GPIO_PIN)
+2022-04-15 16:51:56,247 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHA_GPIO_PIN2)
+2022-04-15 16:51:56,247 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,242 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHA_GPIO_PORT)
+2022-04-15 16:51:56,247 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHA_GPIO_PORT2)
+2022-04-15 16:51:56,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHB_GPIO_PIN)
+2022-04-15 16:51:56,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHB_GPIO_PIN2)
+2022-04-15 16:51:56,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHB_GPIO_PORT)
+2022-04-15 16:51:56,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHB_GPIO_PORT2)
+2022-04-15 16:51:56,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHC_GPIO_PIN)
+2022-04-15 16:51:56,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHC_GPIO_PIN2)
+2022-04-15 16:51:56,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHC_GPIO_PORT)
+2022-04-15 16:51:56,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_NONINVERTINGINPUT_PHC_GPIO_PORT2)
+2022-04-15 16:51:56,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,243 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_OUT_GPIO_PIN)
+2022-04-15 16:51:56,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,244 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_OUT_GPIO_PIN2)
+2022-04-15 16:51:56,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,244 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_OUT_GPIO_PORT)
+2022-04-15 16:51:56,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,244 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPAMP2_OUT_GPIO_PORT2)
+2022-04-15 16:51:56,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,244 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_K)
+2022-04-15 16:51:56,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,244 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_K2)
+2022-04-15 16:51:56,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,244 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_OFF)
+2022-04-15 16:51:56,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,245 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_OFF2)
+2022-04-15 16:51:56,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,245 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_SPEED_RAMP_DURATION_MS)
+2022-04-15 16:51:56,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,245 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_SPEED_RAMP_DURATION_MS2)
+2022-04-15 16:51:56,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,245 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_SPEED_RPM)
+2022-04-15 16:51:56,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,245 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_SPEED_RPM2)
+2022-04-15 16:51:56,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,246 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_VF)
+2022-04-15 16:51:56,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,246 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_VF2)
+2022-04-15 16:51:56,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,246 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_VOLTAGE_d)
+2022-04-15 16:51:56,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,246 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OPEN_LOOP_VOLTAGE_d2)
+2022-04-15 16:51:56,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,246 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OV_CURR_BYPASS_GPIO_PIN)
+2022-04-15 16:51:56,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,246 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OV_CURR_BYPASS_GPIO_PIN2)
+2022-04-15 16:51:56,254 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,246 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OV_CURR_BYPASS_GPIO_PORT)
+2022-04-15 16:51:56,254 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,247 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OV_CURR_BYPASS_GPIO_PORT2)
+2022-04-15 16:51:56,254 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,247 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVERCURR_FEEDBACK_POLARITY)
+2022-04-15 16:51:56,254 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,247 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVERCURR_FEEDBACK_POLARITY2)
+2022-04-15 16:51:56,254 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,247 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_FILTER)
+2022-04-15 16:51:56,255 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,247 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_FILTER2)
+2022-04-15 16:51:56,255 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,247 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_INVERTINGINPUT)
+2022-04-15 16:51:56,255 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,247 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_INVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,255 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,247 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_INVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,255 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_INVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,255 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_INVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,256 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_INVERTINGINPUT_MODE)
+2022-04-15 16:51:56,256 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_INVERTINGINPUT_MODE2)
+2022-04-15 16:51:56,256 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_INVERTINGINPUT2)
+2022-04-15 16:51:56,256 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_NONINVERTINGINPUT)
+2022-04-15 16:51:56,257 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_NONINVERTINGINPUT_GPIO_PIN)
+2022-04-15 16:51:56,257 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_NONINVERTINGINPUT_GPIO_PIN2)
+2022-04-15 16:51:56,257 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,248 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_NONINVERTINGINPUT_GPIO_PORT)
+2022-04-15 16:51:56,257 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,249 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_NONINVERTINGINPUT_GPIO_PORT2)
+2022-04-15 16:51:56,257 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,249 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_NONINVERTINGINPUT2)
+2022-04-15 16:51:56,257 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,249 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT)
+2022-04-15 16:51:56,257 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,249 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT_GPIO_AF)
+2022-04-15 16:51:56,258 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,251 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT_GPIO_AF2)
+2022-04-15 16:51:56,258 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT_GPIO_PIN)
+2022-04-15 16:51:56,258 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT_GPIO_PIN2)
+2022-04-15 16:51:56,258 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT_GPIO_PORT)
+2022-04-15 16:51:56,258 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT_GPIO_PORT2)
+2022-04-15 16:51:56,259 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT_MODE)
+2022-04-15 16:51:56,259 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT_MODE2)
+2022-04-15 16:51:56,259 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUT2)
+2022-04-15 16:51:56,259 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUTPOL)
+2022-04-15 16:51:56,259 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,252 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_OUTPUTPOL2)
+2022-04-15 16:51:56,259 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_SELECTION)
+2022-04-15 16:51:56,260 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (OVP_SELECTION2)
+2022-04-15 16:51:56,260 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_CURRENTS_GPIO_PIN)
+2022-04-15 16:51:56,260 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_CURRENTS_GPIO_PIN2)
+2022-04-15 16:51:56,260 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_CURRENTS_GPIO_PORT)
+2022-04-15 16:51:56,261 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_CURRENTS_GPIO_PORT2)
+2022-04-15 16:51:56,262 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_U_CURR_ADC)
+2022-04-15 16:51:56,262 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_U_CURR_ADC2)
+2022-04-15 16:51:56,262 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_U_GPIO_PIN)
+2022-04-15 16:51:56,262 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,253 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_U_GPIO_PIN2)
+2022-04-15 16:51:56,262 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,254 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_U_GPIO_PORT)
+2022-04-15 16:51:56,262 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,254 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_U_GPIO_PORT2)
+2022-04-15 16:51:56,262 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,254 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UH_GPIO_AF)
+2022-04-15 16:51:56,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,254 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UH_GPIO_AF2)
+2022-04-15 16:51:56,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,254 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UH_GPIO_PIN)
+2022-04-15 16:51:56,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,254 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UH_GPIO_PIN2)
+2022-04-15 16:51:56,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,254 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UH_GPIO_PORT)
+2022-04-15 16:51:56,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,255 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UH_GPIO_PORT2)
+2022-04-15 16:51:56,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,255 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UH_POLARITY)
+2022-04-15 16:51:56,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,255 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UH_POLARITY2)
+2022-04-15 16:51:56,263 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,255 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UL_GPIO_AF)
+2022-04-15 16:51:56,264 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,258 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UL_GPIO_AF2)
+2022-04-15 16:51:56,264 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,258 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UL_GPIO_PIN)
+2022-04-15 16:51:56,264 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,258 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UL_GPIO_PIN2)
+2022-04-15 16:51:56,264 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,258 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UL_GPIO_PORT)
+2022-04-15 16:51:56,264 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,258 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UL_GPIO_PORT2)
+2022-04-15 16:51:56,264 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,258 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UL_POLARITY)
+2022-04-15 16:51:56,264 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,259 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_UL_POLARITY2)
+2022-04-15 16:51:56,265 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,259 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_V_CURR_ADC)
+2022-04-15 16:51:56,265 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,259 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_V_CURR_ADC2)
+2022-04-15 16:51:56,265 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,259 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_V_GPIO_PIN)
+2022-04-15 16:51:56,265 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,259 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_V_GPIO_PIN2)
+2022-04-15 16:51:56,265 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,259 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_V_GPIO_PORT)
+2022-04-15 16:51:56,265 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,259 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_V_GPIO_PORT2)
+2022-04-15 16:51:56,265 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,260 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VH_GPIO_AF)
+2022-04-15 16:51:56,266 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,260 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VH_GPIO_AF2)
+2022-04-15 16:51:56,266 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,260 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VH_GPIO_PIN)
+2022-04-15 16:51:56,266 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,260 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VH_GPIO_PIN2)
+2022-04-15 16:51:56,266 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,260 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VH_GPIO_PORT)
+2022-04-15 16:51:56,266 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,260 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VH_GPIO_PORT2)
+2022-04-15 16:51:56,266 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,260 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VH_POLARITY)
+2022-04-15 16:51:56,267 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,260 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VH_POLARITY2)
+2022-04-15 16:51:56,267 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VL_GPIO_AF)
+2022-04-15 16:51:56,267 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VL_GPIO_AF2)
+2022-04-15 16:51:56,267 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VL_GPIO_PIN)
+2022-04-15 16:51:56,267 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VL_GPIO_PIN2)
+2022-04-15 16:51:56,267 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VL_GPIO_PORT)
+2022-04-15 16:51:56,267 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VL_GPIO_PORT2)
+2022-04-15 16:51:56,267 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VL_POLARITY)
+2022-04-15 16:51:56,268 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_VL_POLARITY2)
+2022-04-15 16:51:56,268 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,261 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_W_CURR_ADC)
+2022-04-15 16:51:56,268 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,262 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_W_CURR_ADC2)
+2022-04-15 16:51:56,268 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,264 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_W_GPIO_PIN)
+2022-04-15 16:51:56,268 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,264 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_W_GPIO_PIN2)
+2022-04-15 16:51:56,269 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,264 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_W_GPIO_PORT)
+2022-04-15 16:51:56,269 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,264 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_W_GPIO_PORT2)
+2022-04-15 16:51:56,269 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,264 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WH_GPIO_AF)
+2022-04-15 16:51:56,269 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,264 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WH_GPIO_AF2)
+2022-04-15 16:51:56,270 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,265 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WH_GPIO_PIN)
+2022-04-15 16:51:56,270 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,265 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WH_GPIO_PIN2)
+2022-04-15 16:51:56,270 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,265 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WH_GPIO_PORT)
+2022-04-15 16:51:56,270 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,265 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WH_GPIO_PORT2)
+2022-04-15 16:51:56,271 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,265 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WH_POLARITY)
+2022-04-15 16:51:56,271 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,265 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WH_POLARITY2)
+2022-04-15 16:51:56,271 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,265 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WL_GPIO_AF)
+2022-04-15 16:51:56,272 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,266 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WL_GPIO_AF2)
+2022-04-15 16:51:56,272 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,266 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WL_GPIO_PIN)
+2022-04-15 16:51:56,272 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,266 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WL_GPIO_PIN2)
+2022-04-15 16:51:56,272 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,266 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WL_GPIO_PORT)
+2022-04-15 16:51:56,272 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,266 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WL_GPIO_PORT2)
+2022-04-15 16:51:56,272 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,267 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WL_POLARITY)
+2022-04-15 16:51:56,273 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,267 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PHASE_WL_POLARITY2)
+2022-04-15 16:51:56,273 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,267 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PWM_TIMER_REMAPPING)
+2022-04-15 16:51:56,273 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,267 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (PWM_TIMER_REMAPPING2)
+2022-04-15 16:51:56,273 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,267 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (R_BRAKE_GPIO_PIN)
+2022-04-15 16:51:56,273 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,267 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (R_BRAKE_GPIO_PIN2)
+2022-04-15 16:51:56,273 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,268 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (R_BRAKE_GPIO_PORT)
+2022-04-15 16:51:56,274 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,268 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (R_BRAKE_GPIO_PORT2)
+2022-04-15 16:51:56,274 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,268 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (RTOS_TIMER)
+2022-04-15 16:51:56,274 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,268 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (RTOS_USE_IRQ)
+2022-04-15 16:51:56,274 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,268 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (SPD_DIFFERENTIAL_TERM_ENABLING)
+2022-04-15 16:51:56,274 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,268 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (SPD_DIFFERENTIAL_TERM_ENABLING2)
+2022-04-15 16:51:56,275 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,268 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (START_STOP_POLARITY)
+2022-04-15 16:51:56,275 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,269 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (START_STOP_POLARITY_EDGE)
+2022-04-15 16:51:56,275 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,269 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (STM32F4xx)
+2022-04-15 16:51:56,275 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,269 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (TEMP_FDBK_GPIO_PIN)
+2022-04-15 16:51:56,275 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,269 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (TEMP_FDBK_GPIO_PIN2)
+2022-04-15 16:51:56,275 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,269 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (TEMP_FDBK_GPIO_PORT)
+2022-04-15 16:51:56,276 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,269 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (TEMP_FDBK_GPIO_PORT2)
+2022-04-15 16:51:56,276 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,270 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (TFDIFFERENTIAL_TERM_ENABLING)
+2022-04-15 16:51:56,276 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,270 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (TFDIFFERENTIAL_TERM_ENABLING2)
+2022-04-15 16:51:56,276 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,270 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (USART_REMAPPING)
+2022-04-15 16:51:56,276 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,270 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (USART_RX_GPIO_PIN)
+2022-04-15 16:51:56,276 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,270 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (USART_RX_GPIO_PORT)
+2022-04-15 16:51:56,277 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,270 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (USART_SPEED)
+2022-04-15 16:51:56,277 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,270 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (USART_TX_GPIO_PIN)
+2022-04-15 16:51:56,277 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,270 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (USART_TX_GPIO_PORT)
+2022-04-15 16:51:56,277 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,271 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (VBUS_GPIO_PIN)
+2022-04-15 16:51:56,277 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,271 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (VBUS_GPIO_PIN2)
+2022-04-15 16:51:56,277 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,271 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (VBUS_GPIO_PORT)
+2022-04-15 16:51:56,278 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,271 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (VBUS_GPIO_PORT2)
+2022-04-15 16:51:56,278 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,271 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (WB_to_Mx_template_version)
+2022-04-15 16:51:56,278 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,271 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (MotorControl) : Invalid parameter (WB_to_Mx_version)
+2022-04-15 16:51:56,278 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,272 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (RCC) : Parameter (48MHZClocksFreq_Value) has invalid value (84000000)
+2022-04-15 16:51:56,278 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,273 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (RCC) : Parameter (RTCHSEDivFreq_Value) has invalid value (4000000)
+2022-04-15 16:51:56,285 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,285 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (TIM1) : Parameter (Pulse) has Id (PWM Generation1 CH1) currently not set
+2022-04-15 16:51:56,286 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,285 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (TIM1) : Parameter (Pulse) has Id (PWM Generation2 CH2) currently not set
+2022-04-15 16:51:56,286 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,285 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (TIM1) : Parameter (Pulse) has Id (PWM Generation3 CH3) currently not set
+2022-04-15 16:51:56,304 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,303 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (TIM8) : Parameter (Pulse) has Id (PWM Generation1 CH1) currently not set
+2022-04-15 16:51:56,304 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,304 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (TIM8) : Parameter (Pulse) has Id (PWM Generation2 CH2) currently not set
+2022-04-15 16:51:56,304 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,304 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (TIM8) : Parameter (Pulse) has Id (PWM Generation3 CH3) currently not set
+2022-04-15 16:51:56,756 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,756 [INFO] UtilMem:74 - End LoadConfig() Used Memory: 496064120 Bytes (838860800)
+2022-04-15 16:51:56,758 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:56,757 [INFO] DbMcusXml:97 - Load MCU database from F:\foc_app\cubemx\\db\/mcu/families.xml
+2022-04-15 16:51:57,500 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:57,500 [INFO] DbMcusJson:92 - JSON generation date=Mon Jun 07 16:53:21 CST 2021 (1623056001)
+2022-04-15 16:51:58,243 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,243 [INFO] DbMcus:176 - Found 1835 MCUs (1796 are supported by CubeMX, 1826 are visible in CubeMX)
+2022-04-15 16:51:58,244 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,243 [INFO] ApiDb:229 - User favorites file not found: C:\Users\57148/.stm32cubemx/favorites.mcus.txt
+2022-04-15 16:51:58,244 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,244 [INFO] DbMcus:188 - Set 0 / 0 favorites MCUs
+2022-04-15 16:51:58,247 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,247 [INFO] ThirdParty:751 - entering critical section [change project]
+2022-04-15 16:51:58,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,247 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 3.1.0
+2022-04-15 16:51:58,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,247 [INFO] ThirdParty:939 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.2.0
+2022-04-15 16:51:58,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,247 [INFO] ThirdParty:939 - CMSIS Pack Vendor :RoweBots I-CUBE-UNISONRTOS 5.5.0-4
+2022-04-15 16:51:58,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.0.0
+2022-04-15 16:51:58,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2022-04-15 16:51:58,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 2.0.0
+2022-04-15 16:51:58,248 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 1.0.0
+2022-04-15 16:51:58,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 1.0.0
+2022-04-15 16:51:58,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2022-04-15 16:51:58,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2022-04-15 16:51:58,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2022-04-15 16:51:58,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.1.2
+2022-04-15 16:51:58,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2022-04-15 16:51:58,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,248 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.0
+2022-04-15 16:51:58,249 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.0.0
+2022-04-15 16:51:58,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 9.2.0
+2022-04-15 16:51:58,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 1.0.0
+2022-04-15 16:51:58,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 4.2.0
+2022-04-15 16:51:58,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2022-04-15 16:51:58,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.1
+2022-04-15 16:51:58,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2022-04-15 16:51:58,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 7.1.0
+2022-04-15 16:51:58,250 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.19.1
+2022-04-15 16:51:58,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 6.2.3
+2022-04-15 16:51:58,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,249 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.3.0
+2022-04-15 16:51:58,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 1.0.0
+2022-04-15 16:51:58,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2022-04-15 16:51:58,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2022-04-15 16:51:58,251 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.2.0
+2022-04-15 16:51:58,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.0.0
+2022-04-15 16:51:58,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 3.1.1
+2022-04-15 16:51:58,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 5.2.0
+2022-04-15 16:51:58,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2022-04-15 16:51:58,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2022-04-15 16:51:58,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.2.2
+2022-04-15 16:51:58,252 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2022-04-15 16:51:58,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 2.0.3
+2022-04-15 16:51:58,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 2.1.0
+2022-04-15 16:51:58,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2022-04-15 16:51:58,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,250 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2022-04-15 16:51:58,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,251 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.0.0
+2022-04-15 16:51:58,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,251 [INFO] ThirdParty:939 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2022-04-15 16:51:58,253 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,251 [INFO] ThirdParty:757 - exiting critical section [change project]
+2022-04-15 16:51:58,603 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,602 [INFO] PinOutPanel:1434 - setPackage(No Configuration,No Configuration)
+2022-04-15 16:51:58,604 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:58,604 [INFO] PinOutPanel:1434 - setPackage(STM32F407IGHx,UFBGA176)
+2022-04-15 16:51:59,078 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:59,078 [INFO] UtilMem:74 - Before build in PCC Used Memory: 618493240 Bytes (804257792)
+2022-04-15 16:51:59,461 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:59,461 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/57148/.stm32cubemx/plugins/power
+2022-04-15 16:51:59,503 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:59,503 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/57148/.stm32cubemx/plugins/power
+2022-04-15 16:51:59,566 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:59,565 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/57148/.stm32cubemx/plugins/power
+2022-04-15 16:51:59,575 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:59,574 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/57148/.stm32cubemx/plugins/power
+2022-04-15 16:51:59,745 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:59,745 [INFO] UtilMem:74 - After build in PCC Used Memory: 676084632 Bytes (804257792)
+2022-04-15 16:51:59,826 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:59,826 [INFO] ApiDbMcu:456 - Load IP Config File for FREERTOS
+2022-04-15 16:51:59,987 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:51:59,986 [INFO] ApiDbMcu:456 - Load IP Config File for MotorControl
+2022-04-15 16:52:00,035 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,035 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,036 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,035 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,036 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,035 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,036 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,036 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,036 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,036 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,037 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,036 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,037 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,037 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,037 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,037 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,038 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,037 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,038 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,038 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,038 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,038 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,038 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,038 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,039 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,039 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,039 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,040 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,040 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,040 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,040 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,040 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,040 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,040 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,040 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,041 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,041 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,041 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,041 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,041 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,041 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,042 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,042 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,042 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,042 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,043 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,043 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,043 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,043 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,044 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,043 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,044 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,044 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,045 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,044 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,045 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,045 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,046 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,045 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,046 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,046 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,047 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,046 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,047 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,048 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,048 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,048 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,048 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,049 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,049 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,049 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,049 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,049 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,049 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,050 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,050 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,050 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,050 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,051 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,050 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,051 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,051 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,052 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,051 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,052 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,052 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,052 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,052 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,053 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,053 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,053 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,053 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,054 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,054 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,054 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,054 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,055 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,055 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,055 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,055 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,056 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,056 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,056 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,056 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,057 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,057 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,058 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,058 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,058 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,058 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,059 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,059 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,060 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,059 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2022-04-15 16:52:00,073 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,072 [INFO] ApiDbMcu:456 - Load IP Config File for PDM2PCM
+2022-04-15 16:52:00,635 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,635 [INFO] RtosManager:591 - Active RTOS found at IOC load: FREERTOS [Cortex-M4NS]
+2022-04-15 16:52:00,638 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:00,637 [INFO] OpenFileManager:294 - Restore cursor
+2022-04-15 16:52:01,185 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,185 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 633684288 Bytes (816316416)
+2022-04-15 16:52:01,822 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: MotorControl
+2022-04-15 16:52:01,822 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: FREERTOS
+2022-04-15 16:52:01,822 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: TIM1_8
+2022-04-15 16:52:01,822 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: TIM1_8
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: TIM1_8
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: ADC
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SYS
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: ADC
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: RCC
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: NVIC
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: USART
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,822 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: TIM1_8
+2022-04-15 16:52:01,823 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,823 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: GPIO
+2022-04-15 16:52:01,827 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:01,827 [INFO] CodeGenerator:639 - code generatio: config db path: F:\foc_app\cubemx\\db\
+2022-04-15 16:52:03,278 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:03,278 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\license.tmp_save
+2022-04-15 16:52:03,654 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:03,653 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\license.tmp
+2022-04-15 16:52:03,749 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:03,749 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\gpio.tmp_save
+2022-04-15 16:52:03,879 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:03,878 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\gpio.tmp
+2022-04-15 16:52:04,499 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,498 [INFO] Middleware:1252 - No code input for Bsp Dependency
+2022-04-15 16:52:04,506 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,506 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_inc.tmp_save
+2022-04-15 16:52:04,590 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,590 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_inc.tmp
+2022-04-15 16:52:04,593 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,593 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_vars.tmp_save
+2022-04-15 16:52:04,666 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,665 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_vars.tmp
+2022-04-15 16:52:04,669 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,669 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_pfp.tmp_save
+2022-04-15 16:52:04,742 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,741 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_pfp.tmp
+2022-04-15 16:52:04,745 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,744 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_obj_creat.tmp_save
+2022-04-15 16:52:04,827 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,827 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_obj_creat.tmp
+2022-04-15 16:52:04,830 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,830 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_kernelStart.tmp_save
+2022-04-15 16:52:04,899 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,899 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_kernelStart.tmp
+2022-04-15 16:52:04,902 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,902 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_default_thread.tmp_save
+2022-04-15 16:52:04,964 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,964 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_default_thread.tmp
+2022-04-15 16:52:04,967 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:04,966 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_threads.tmp_save
+2022-04-15 16:52:05,026 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,025 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\rtos_threads.tmp
+2022-04-15 16:52:05,039 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,038 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\FreeRTOSConfig.h_save
+2022-04-15 16:52:05,154 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\FreeRTOSConfig.h
+2022-04-15 16:52:05,168 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,168 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\freertos.c_save
+2022-04-15 16:52:05,261 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\freertos.c
+2022-04-15 16:52:05,307 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,306 [INFO] Middleware:1252 - No code input for Bsp Dependency
+2022-04-15 16:52:05,396 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,396 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\motorcontrol.c_save
+2022-04-15 16:52:05,545 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\motorcontrol.c
+2022-04-15 16:52:05,555 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,555 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\motorcontrol.h_save
+2022-04-15 16:52:05,645 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\motorcontrol.h
+2022-04-15 16:52:05,674 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,673 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\drive_parameters.h_save
+2022-04-15 16:52:05,798 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\drive_parameters.h
+2022-04-15 16:52:05,805 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,804 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_tasks.h_save
+2022-04-15 16:52:05,881 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_tasks.h
+2022-04-15 16:52:05,899 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:05,898 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_api.c_save
+2022-04-15 16:52:06,030 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_api.c
+2022-04-15 16:52:06,048 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:06,048 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\motor_control_protocol.c_save
+2022-04-15 16:52:06,148 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\motor_control_protocol.c
+2022-04-15 16:52:06,157 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:06,157 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\motor_control_protocol.h_save
+2022-04-15 16:52:06,222 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\motor_control_protocol.h
+2022-04-15 16:52:06,233 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:06,233 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_api.h_save
+2022-04-15 16:52:06,309 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_api.h
+2022-04-15 16:52:06,321 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:06,320 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_config.c_save
+2022-04-15 16:52:06,464 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_config.c
+2022-04-15 16:52:06,477 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:06,477 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_config.h_save
+2022-04-15 16:52:06,572 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_config.h
+2022-04-15 16:52:06,585 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:06,585 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_stm_types.h_save
+2022-04-15 16:52:06,655 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_stm_types.h
+2022-04-15 16:52:06,668 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:06,668 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_tasks.c_save
+2022-04-15 16:52:06,895 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_tasks.c
+2022-04-15 16:52:06,908 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:06,907 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\regular_conversion_manager.c_save
+2022-04-15 16:52:07,028 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\regular_conversion_manager.c
+2022-04-15 16:52:07,038 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,038 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\regular_conversion_manager.h_save
+2022-04-15 16:52:07,131 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\regular_conversion_manager.h
+2022-04-15 16:52:07,147 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,147 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_math.c_save
+2022-04-15 16:52:07,229 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_math.c
+2022-04-15 16:52:07,236 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,236 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_math.h_save
+2022-04-15 16:52:07,299 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_math.h
+2022-04-15 16:52:07,312 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,311 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_interface.c_save
+2022-04-15 16:52:07,418 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_interface.c
+2022-04-15 16:52:07,431 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,431 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_interface.h_save
+2022-04-15 16:52:07,501 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_interface.h
+2022-04-15 16:52:07,516 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,516 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\parameters_conversion.h_save
+2022-04-15 16:52:07,662 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\parameters_conversion.h
+2022-04-15 16:52:07,669 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,669 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\parameters_conversion_f4xx.h_save
+2022-04-15 16:52:07,741 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\parameters_conversion_f4xx.h
+2022-04-15 16:52:07,749 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,748 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\pmsm_motor_parameters.h_save
+2022-04-15 16:52:07,808 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\pmsm_motor_parameters.h
+2022-04-15 16:52:07,819 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,818 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\power_stage_parameters.h_save
+2022-04-15 16:52:07,880 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\power_stage_parameters.h
+2022-04-15 16:52:07,892 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:07,892 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\stm32f4xx_mc_it.c_save
+2022-04-15 16:52:08,014 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\stm32f4xx_mc_it.c
+2022-04-15 16:52:08,027 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,027 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_parameters.h_save
+2022-04-15 16:52:08,101 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\mc_parameters.h
+2022-04-15 16:52:08,119 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,119 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_parameters.c_save
+2022-04-15 16:52:08,250 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\mc_parameters.c
+2022-04-15 16:52:08,262 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,262 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\ui_task.c_save
+2022-04-15 16:52:08,325 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\ui_task.c
+2022-04-15 16:52:08,337 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,336 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\ui_task.h_save
+2022-04-15 16:52:08,398 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\ui_task.h
+2022-04-15 16:52:08,411 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,411 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\user_interface.c_save
+2022-04-15 16:52:08,541 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\user_interface.c
+2022-04-15 16:52:08,559 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,558 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\user_interface.h_save
+2022-04-15 16:52:08,664 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\user_interface.h
+2022-04-15 16:52:08,695 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,695 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\stm32f4xx_it.c_save
+2022-04-15 16:52:08,793 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\stm32f4xx_it.c
+2022-04-15 16:52:08,799 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,799 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\stm32f4xx_it.h_save
+2022-04-15 16:52:08,862 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\stm32f4xx_it.h
+2022-04-15 16:52:08,881 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:08,881 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\stm32f4xx_hal_msp.c_save
+2022-04-15 16:52:09,104 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\stm32f4xx_hal_msp.c
+2022-04-15 16:52:09,110 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:09,109 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\system.tmp_save
+2022-04-15 16:52:09,184 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:09,183 [INFO] CodeEngine:247 - Generated code: F:\foc_project\foc_pmsm_2m_hall_os\MXTmpFiles\system.tmp
+2022-04-15 16:52:09,194 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:09,194 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\stm32f4xx_hal_timebase_tim.c_save
+2022-04-15 16:52:09,293 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\stm32f4xx_hal_timebase_tim.c
+2022-04-15 16:52:09,310 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:09,309 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\stm32f4xx_hal_conf.h_save
+2022-04-15 16:52:09,416 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\stm32f4xx_hal_conf.h
+2022-04-15 16:52:09,479 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:09,478 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Inc\main.h_save
+2022-04-15 16:52:09,573 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Inc\main.h
+2022-04-15 16:52:09,590 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:09,590 [INFO] CodeEngine:229 - oldGeneratedFile, F:\foc_project\foc_pmsm_2m_hall_os\Src\main.c_save
+2022-04-15 16:52:09,821 INFO  [LineInfo_to_exitCode.log_LineInfo] Generated code: F:\foc_project\foc_pmsm_2m_hall_os\Src\main.c
+2022-04-15 16:52:10,364 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,363 [INFO] ProjectBuilder:2328 - Time for Copy HAL[0] : 100mS.
+2022-04-15 16:52:10,376 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,376 [INFO] ProjectBuilder:3259 - Project Generator version: 3.11.2
+2022-04-15 16:52:10,768 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,768 [INFO] ConfigFileManager:1238 - The Die is : DIE413
+2022-04-15 16:52:10,774 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,773 [INFO] ApiDbMcu:456 - Load IP Config File for FATFS
+2022-04-15 16:52:10,776 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,775 [INFO] ApiDbMcu:456 - Load IP Config File for LIBJPEG
+2022-04-15 16:52:10,780 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,780 [INFO] ApiDbMcu:456 - Load IP Config File for LWIP
+2022-04-15 16:52:10,785 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,784 [INFO] ApiDbMcu:456 - Load IP Config File for MBEDTLS
+2022-04-15 16:52:10,792 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,792 [INFO] ApiDbMcu:456 - Load IP Config File for USB_DEVICE
+2022-04-15 16:52:10,796 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:10,795 [INFO] ApiDbMcu:456 - Load IP Config File for USB_HOST
+2022-04-15 16:52:13,320 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:13,319 [INFO] ConfigFileManager:2320 - mx.scratch is deleted!
+2022-04-15 16:52:13,320 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:13,320 [INFO] ProjectBuilder:3425 - Time for Generating toolchain IDE Files: 2945mS.
+2022-04-15 16:52:14,132 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:14,131 [INFO] ProjectBuilder:2207 - Time for Copy CMSIS : 811mS.
+2022-04-15 16:52:14,904 DEBUG [LineInfo_to_exitCode.log_LineInfo] 2022-04-15 16:52:14,904 [INFO] ProjectBuilder:2207 - Time for Copy CMSIS : 769mS.
+2022-04-15 16:52:16,420 INFO  [Main.lambda$run$0] Code generation completed
+2022-04-15 16:52:16,421 DEBUG [Main.lambda$run$0] System exists with return code 0

@@ -1,0 +1,6 @@
+#
+#Sat Apr 16 10:17:55 CST 2022
+selected.firmware_ver=Latest
+selected.cubemx=6.1.1
+selected.toolchain=Keil MDK-ARM V5
+selected.driver=HAL - Hardware Abstraction Layer
